@@ -10,7 +10,8 @@
 
 
 
-<img src=https://magma.com/shared/jk0zzosdyGsPQ6Y7Qv8oNj width="400" align="center"> 
+
+<img src=https://magma.com/shared/jk0zzosdyGsPQ6Y7Qv8oNj width="350" align="center"> 
 
  </br>
 
@@ -18,3 +19,26 @@
 
   </br>
 
+
+ㅤ<table border="0" align="center" style="margin-bottom 20" style="margin-right 2">
+    <tr align="left"></tr>
+      <th>
+    　　  infp + so4　　i block freely + basic dni
+        ㅤ<br>
+            　　  autistic + undiagnosed osdd 1b　　smg4 special interest
+        ㅤ<br>
+      </th>
+    </table>
+<span style="clear: both" />
+     </br>
+
+
+
+
+     
+<img src=https://magma.com/shared/PPMDhQtrD0OuLl5_Vl1t2j width="400" align="center"> 
+
+ </br>
+
+ 
+art by arrimorr on tumblr.
