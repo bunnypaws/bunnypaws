@@ -27,7 +27,7 @@
       <th>
     　　  infp + so4　　i block freely + basic dni
         ㅤ<br>
-            　　  autistic + undiagnosed osdd 1b　　smg4 special interest
+            　　  autistic + suspected osdd 1b　　smg4 special interest
         ㅤ<br>
       </th>
     </table>
